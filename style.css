@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght=0,400..900;1,400..900&family=Poppins:wght=300;400;500;600;700&display=swap');
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #080302;
+            color: #f5ebe6;
+            overflow-x: hidden;
+        }
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #080302;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c89666;
+            border-radius: 4px;
+        }
+        .glass {
+            background: rgba(24, 12, 9, 0.65);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(200, 150, 102, 0.15);
+            transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        .glass-modal {
+            background: rgba(14, 6, 5, 0.96);
+            backdrop-filter: blur(28px);
+            -webkit-backdrop-filter: blur(28px);
+            border: 1px solid rgba(200, 150, 102, 0.25);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* 3D Coffee Card Hover Glows */
+        .coffee-card {
+            transition: all 0.5s cubic-bezier(0.2, 1, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        .coffee-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 50%; height: 100%;
+            background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.03) 50%, rgba(255,255,255,0) 100%);
+            transform: skewX(-25deg);
+            transition: 0.75s;
+        }
+        .coffee-card:hover::before {
+            left: 150%;
+        }
+        .coffee-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            border-color: rgba(200, 150, 102, 0.6);
+            box-shadow: 0 20px 40px rgba(200, 150, 102, 0.15), inset 0 0 15px rgba(200, 150, 102, 0.05);
+        }
+
+        /* Floating Coffee Beans in Background */
+        @keyframes floatBean {
+            0% { transform: translateY(0px) rotate(0deg); opacity: 0.15; }
+            50% { transform: translateY(-25px) rotate(180deg); opacity: 0.3; }
+            100% { transform: translateY(0px) rotate(360deg); opacity: 0.15; }
+        }
+        .floating-bean-1 { animation: floatBean 12s infinite ease-in-out; }
+        .floating-bean-2 { animation: floatBean 18s infinite ease-in-out 2s; }
+        .floating-bean-3 { animation: floatBean 15s infinite ease-in-out 4s; }
+
+        /* Liquid Wave Animation for interactive visual cup */
+        @keyframes wave {
+            0%, 100% { transform: translate(-50%, -70%) rotate(0deg); }
+            50% { transform: translate(-50%, -72%) rotate(180deg); }
+        }
+        .liquid-wave {
+            position: absolute;
+            width: 250%;
+            height: 250%;
+            top: 0;
+            left: 50%;
+            background-color: rgba(12, 6, 4, 0.45);
+            border-radius: 42%;
+            animation: wave 12s infinite linear;
+            pointer-events: none;
+        }
+
+        /* Continuous Steam Animation */
+        @keyframes steamRise {
+            0% { transform: translateY(10px) scaleX(0.8); opacity: 0; filter: blur(2px); }
+            15% { opacity: 0.4; }
+            50% { transform: translateY(-25px) scaleX(1.2); opacity: 0.2; filter: blur(4px); }
+            100% { transform: translateY(-60px) scaleX(1.5); opacity: 0; filter: blur(6px); }
+        }
+        .steam-puff {
+            animation: steamRise 4s infinite linear;
+        }
+
+        /* Luxury Gradient Text */
+        .text-gradient {
+            background: linear-gradient(135deg, #ffffff 30%, #ebd7cc 60%, #c89666 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }

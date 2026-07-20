@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Essence | The Grand Coffee Codex & History</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+</head>
+
+</head>
+<body class="relative">
+
+    <!-- Ambient Glowing Orbs -->
+    <div class="absolute top-0 left-1/4 w-[500px] h-[500px] bg-[#c89666]/5 rounded-full filter blur-[120px] pointer-events-none"></div>
+    <div class="absolute top-1/2 right-1/4 w-[600px] h-[600px] bg-[#5c3a21]/10 rounded-full filter blur-[150px] pointer-events-none"></div>
+
+    <!-- Floating Background Beans -->
+    <div class="absolute top-1/4 left-10 pointer-events-none z-10 floating-bean-1 text-[#c89666]/20 text-4xl"><i class="fa-solid fa-seedling"></i></div>
+    <div class="absolute top-2/3 right-12 pointer-events-none z-10 floating-bean-2 text-[#c89666]/20 text-5xl"><i class="fa-solid fa-seedling"></i></div>
+    <div class="absolute top-1/3 right-1/3 pointer-events-none z-10 floating-bean-3 text-[#c89666]/15 text-3xl"><i class="fa-solid fa-seedling"></i></div>
+
+    <!-- Premium Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-40 glass px-6 py-5 flex justify-between items-center transition-all duration-300">
+        <a href="#hero" class="serif text-2xl font-black text-[#c89666] tracking-[0.2em] hover:opacity-85 transition-opacity">CAFÉ ESSENCE</a>
+        <div class="hidden md:flex space-x-8 text-xs uppercase tracking-[0.18em] font-bold">
+            <a href="#hero" class="hover:text-[#c89666] transition-colors">Home</a>
+            <a href="#types" class="hover:text-[#c89666] transition-colors">The Map</a>
+            <a href="#history" class="hover:text-[#c89666] transition-colors">History</a>
+            <a href="#production" class="hover:text-[#c89666] transition-colors">Production</a>
+            <a href="#exotics" class="hover:text-[#c89666] transition-colors">Exotics & Viral</a>
+        </div>
+        <a href="#types" class="bg-[#c89666] text-[#0c0604] px-6 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider hover:bg-[#e0ab7a] transition-all transform hover:scale-105 shadow-lg shadow-[#c89666]/25">The Coffee Map</a>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+<section id="hero" class="min-h-screen flex items-center justify-center relative pt-28 pb-16 px-6 overflow-hidden">
+    
+    <!-- Hero Content -->
+    <div class="space-y-8 text-center max-w-4xl mx-auto">
+
+      <!-- Main Heading -->
+      <h1 class="font-serif text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-black text-white leading-[1.05] tracking-tight drop-shadow-2xl">
+        The Craft <br>
+        <span class="bg-gradient-to-r from-[#f3d0ab] via-[#c89666] to-[#9e693b] bg-clip-text text-transparent">
+          Of Coffee
+        </span>
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="text-stone-300 text-base md:text-lg max-w-2xl mx-auto leading-relaxed font-light tracking-wide">
+        Step into an exquisite visual exploration of the planet's rarest, most legendary beans, historic timelines, and interactive brewing physics. Discover your perfect palate.
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="pt-4 flex flex-col sm:flex-row justify-center items-center gap-4">
+        <a href="#types" class="w-full sm:w-auto group inline-flex items-center justify-center gap-3 bg-[#c89666] text-[#0c0604] px-8 py-4 rounded-full font-bold text-xs md:text-sm uppercase tracking-widest hover:bg-[#e0ab7a] transition-all duration-300 transform hover:-translate-y-0.5 shadow-xl shadow-[#c89666]/20">
+          Explore Coffee Map 
+          <svg class="w-4 h-4 transform group-hover:translate-x-1.5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+          </svg>
+        </a>
+
+        <a href="#history" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white/[0.04] border border-white/15 text-stone-200 px-8 py-4 rounded-full font-bold text-xs md:text-sm uppercase tracking-widest hover:bg-white/[0.08] hover:border-white/30 transition-all duration-300 backdrop-blur-md">
+          Read History
+        </a>
+      </div>
+    </div>
+
+</section>
+
+    <!-- 2. INTERACTIVE TYPES OF COFFEE (THE WORLD MAP) -->
+    <section id="types" class="min-h-screen py-28 px-6 md:px-12 bg-[#080302] relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <span class="text-[#c89666] uppercase tracking-[0.25em] text-xs font-bold">Interactive Guide</span>
+                <h2 class="serif text-4xl md:text-6xl font-black mt-2 text-white">The Ultimate Coffee Map</h2>
+                <p class="text-gray-400 mt-4 max-w-xl mx-auto">Discover legendary brews from across the globe. Select a category below, click any card, and explore its animated dynamic liquid recipe anatomy!</p>
+                <div class="w-20 h-1 bg-[#c89666] mx-auto mt-6 rounded"></div>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12 reveal">
+                <button onclick="filterCoffee('all')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-[#c89666] text-[#0c0604]">All Coffees</button>
+                <button onclick="filterCoffee('black')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-[#1c110d] text-gray-300 hover:text-white border border-[#c89666]/10 hover:border-[#c89666]/40">Black Coffee</button>
+                <button onclick="filterCoffee('milk')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-[#1c110d] text-gray-300 hover:text-white border border-[#c89666]/10 hover:border-[#c89666]/40">With Milk</button>
+                <button onclick="filterCoffee('iced')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-[#1c110d] text-gray-300 hover:text-white border border-[#c89666]/10 hover:border-[#c89666]/40">Iced & Cold</button>
+                <button onclick="filterCoffee('specialty')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-[#1c110d] text-gray-300 hover:text-white border border-[#c89666]/10 hover:border-[#c89666]/40">Specialty & Trad</button>
+                <button onclick="filterCoffee('viral')" class="tab-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-[#1c110d] text-gray-300 hover:text-white border border-[#c89666]/10 hover:border-[#c89666]/40">Viral Trends</button>
+            </div>
+
+            <!-- Coffee Cards Grid -->
+            <div id="coffee-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+                <!-- Cards dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- DYNAMIC DUAL-PANEL ANATOMY MODAL OVERLAY -->
+    <div id="detail-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/95 opacity-0 pointer-events-none transition-all duration-300">
+        <div class="glass-modal max-w-4xl w-full rounded-[2.5rem] overflow-hidden p-6 md:p-10 relative transform scale-95 transition-transform duration-300 shadow-2xl shadow-black">
+            <!-- Close Button -->
+            <button onclick="closeModal()" class="absolute top-6 right-6 w-12 h-12 rounded-full flex items-center justify-center bg-white/5 hover:bg-white/10 text-white transition-all z-10">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            
+            <!-- Split Screen Modal Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                
+                <!-- Left Content Pane: Dynamic CSS Visual Cup -->
+                <div class="md:col-span-5 flex flex-col justify-center items-center py-6 relative bg-black/30 rounded-[2rem] border border-white/5 p-6">
+                    <!-- Dynamic Animated Steam -->
+                    <div class="absolute -top-6 flex space-x-2">
+                        <div class="steam-line w-1 h-14 bg-[#c89666]/40 rounded-full blur-[2px] steam-puff" style="animation-delay: 0.1s;"></div>
+                        <div class="steam-line w-1.5 h-16 bg-[#c89666]/30 rounded-full blur-[3px] steam-puff" style="animation-delay: 0.5s;"></div>
+                        <div class="steam-line w-1.5 h-10 bg-[#c89666]/40 rounded-full blur-[2px] steam-puff" style="animation-delay: 0.9s;"></div>
+                    </div>
+
+                    <!-- Visual Cup Shell -->
+                    <div id="modal-visual-cup" class="relative w-48 h-64 flex flex-col justify-end border-x-[6px] border-b-[6px] border-white/20 rounded-b-[2.5rem] overflow-hidden p-1 shadow-2xl">
+                        <!-- Layers dynamically loaded -->
+                    </div>
+                    <span class="text-[10px] uppercase tracking-widest text-[#c89666] font-bold mt-4 animate-pulse">Hover layers to explore ingredients</span>
+                </div>
+
+                <!-- Right Content Pane: Text Analysis & Recipes -->
+                <div id="modal-text-pane" class="md:col-span-7 space-y-6">
+                    <!-- Text fields loaded dynamically -->
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. DEEP CHRONICLE HISTORY SECTION -->
+<section id="history" class="py-24 px-6 bg-gradient-to-b from-[#080302] via-[#0e0503] to-[#120704] relative overflow-hidden">
+    <!-- Subtle Background Glow -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#c89666]/5 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-5xl mx-auto relative z-10">
+        <!-- Section Header -->
+        <div class="text-center mb-20 reveal">
+            <span class="text-[#c89666] uppercase tracking-[0.3em] text-[11px] font-bold">The Codex</span>
+            <h2 class="serif text-4xl md:text-5xl font-black mt-2 text-white tracking-wide">Chronicles of the Bean</h2>
+            <p class="text-gray-400 mt-3 max-w-xl mx-auto text-sm font-light">A thousand-year journey from wild Ethiopian highlands to the modern artisanal cup.</p>
+            <div class="w-12 h-[2px] bg-[#c89666] mx-auto mt-5 rounded-full"></div>
+        </div>
+
+        <!-- Vertical Timeline Grid -->
+        <div class="relative border-l border-[#c89666]/20 ml-4 md:ml-28 space-y-12">
+            
+            <!-- Era 1 -->
+            <div class="relative reveal pl-6 md:pl-12 group">
+                <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#c89666] group-hover:scale-150 transition-transform duration-300 shadow-[0_0_10px_#c89666]"></div>
+                <div class="absolute left-[-100px] top-0 hidden md:block w-20 text-right">
+                    <span class="serif text-[#c89666] text-sm font-bold tracking-wider">Pre-9th C.</span>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 hover:border-[#c89666]/30 p-5 rounded-xl backdrop-blur-sm transition-all duration-300">
+                    <span class="serif text-[#c89666] text-xs font-bold md:hidden block mb-1">Pre-9th Century</span>
+                    <h3 class="text-xl font-bold text-white mb-2">The Ethiopian Origins</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        *Coffea arabica* originated wild in Kaffa, Ethiopia. Early nomadic tribes crushed the cherries with fats as high-energy rations for long hunting journeys.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Era 2 -->
+            <div class="relative reveal pl-6 md:pl-12 group">
+                <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#c89666] group-hover:scale-150 transition-transform duration-300 shadow-[0_0_10px_#c89666]"></div>
+                <div class="absolute left-[-100px] top-0 hidden md:block w-20 text-right">
+                    <span class="serif text-[#c89666] text-sm font-bold tracking-wider">c. 850 CE</span>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 hover:border-[#c89666]/30 p-5 rounded-xl backdrop-blur-sm transition-all duration-300">
+                    <span class="serif text-[#c89666] text-xs font-bold md:hidden block mb-1">c. 850 CE</span>
+                    <h3 class="text-xl font-bold text-white mb-2">Kaldi’s Discovery</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Legend holds that Kaldi, a goat herder, noticed his energetic flock eating bright red cherries. Monks threw the beans into fire, releasing the first fragrant roast.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Era 3 -->
+            <div class="relative reveal pl-6 md:pl-12 group">
+                <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#c89666] group-hover:scale-150 transition-transform duration-300 shadow-[0_0_10px_#c89666]"></div>
+                <div class="absolute left-[-100px] top-0 hidden md:block w-20 text-right">
+                    <span class="serif text-[#c89666] text-sm font-bold tracking-wider">15th C.</span>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 hover:border-[#c89666]/30 p-5 rounded-xl backdrop-blur-sm transition-all duration-300">
+                    <span class="serif text-[#c89666] text-xs font-bold md:hidden block mb-1">15th Century</span>
+                    <h3 class="text-xl font-bold text-white mb-2">Sufi Mystics & Mocha</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed mb-3">
+                        Yemeni Sufi monks brewed coffee to remain focused through late-night prayers. The **Port of Mocha** quickly became the world’s main coffee trading hub.
+                    </p>
+                    <div class="inline-flex items-center text-[11px] text-[#c89666] font-medium bg-[#c89666]/10 px-2.5 py-1 rounded-full">
+                        <i class="fa-solid fa-anchor mr-1.5 text-[10px]"></i> Birth of global trade
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 4 -->
+            <div class="relative reveal pl-6 md:pl-12 group">
+                <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#c89666] group-hover:scale-150 transition-transform duration-300 shadow-[0_0_10px_#c89666]"></div>
+                <div class="absolute left-[-100px] top-0 hidden md:block w-20 text-right">
+                    <span class="serif text-[#c89666] text-sm font-bold tracking-wider">16th C.</span>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 hover:border-[#c89666]/30 p-5 rounded-xl backdrop-blur-sm transition-all duration-300">
+                    <span class="serif text-[#c89666] text-xs font-bold md:hidden block mb-1">16th Century</span>
+                    <h3 class="text-xl font-bold text-white mb-2">Qahveh Khaneh</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Public coffeehouses arose across Cairo, Istanbul, and Mecca—serving as vibrant hubs for lively debate, chess, music, and social connection.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Era 5 -->
+            <div class="relative reveal pl-6 md:pl-12 group">
+                <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#c89666] group-hover:scale-150 transition-transform duration-300 shadow-[0_0_10px_#c89666]"></div>
+                <div class="absolute left-[-100px] top-0 hidden md:block w-20 text-right">
+                    <span class="serif text-[#c89666] text-sm font-bold tracking-wider">17th C.</span>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 hover:border-[#c89666]/30 p-5 rounded-xl backdrop-blur-sm transition-all duration-300">
+                    <span class="serif text-[#c89666] text-xs font-bold md:hidden block mb-1">17th Century</span>
+                    <h3 class="text-xl font-bold text-white mb-2">Penny Universities & Expansion</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed mb-3">
+                        European coffeehouses sparked intellectual revolutions. Meanwhile, botanical trade expanded cultivation across the globe:
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] text-gray-300">
+                        <div class="flex items-center bg-white/5 p-2 rounded-lg"><i class="fa-solid fa-seedling text-[#c89666] mr-2"></i>Baba Budan brings beans to India</div>
+                        <div class="flex items-center bg-white/5 p-2 rounded-lg"><i class="fa-solid fa-ship text-[#c89666] mr-2"></i>Dutch establish plantations in Java</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 6 -->
+            <div class="relative reveal pl-6 md:pl-12 group">
+                <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#c89666] group-hover:scale-150 transition-transform duration-300 shadow-[0_0_10px_#c89666]"></div>
+                <div class="absolute left-[-100px] top-0 hidden md:block w-20 text-right">
+                    <span class="serif text-[#c89666] text-sm font-bold tracking-wider">18th C.</span>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 hover:border-[#c89666]/30 p-5 rounded-xl backdrop-blur-sm transition-all duration-300">
+                    <span class="serif text-[#c89666] text-xs font-bold md:hidden block mb-1">18th Century</span>
+                    <h3 class="text-xl font-bold text-white mb-2">Rise of Brazil</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Coffee crossed the Atlantic into the Americas and Caribbean. Brazil’s rich climate made it the dominant force in global coffee supply.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Era 7 -->
+            <div class="relative reveal pl-6 md:pl-12 group">
+                <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#c89666] group-hover:scale-150 transition-transform duration-300 shadow-[0_0_10px_#c89666]"></div>
+                <div class="absolute left-[-100px] top-0 hidden md:block w-20 text-right">
+                    <span class="serif text-[#c89666] text-sm font-bold tracking-wider">1800s-1900s</span>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 hover:border-[#c89666]/30 p-5 rounded-xl backdrop-blur-sm transition-all duration-300">
+                    <span class="serif text-[#c89666] text-xs font-bold md:hidden block mb-1">1800s - 1900s</span>
+                    <h3 class="text-xl font-bold text-white mb-2">Industrial Roasting & Espresso</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Industrial processing brought coffee into everyday homes. In Italy, engineers patented high-pressure espresso machines, inventing modern coffee culture.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Era 8 -->
+            <div class="relative reveal pl-6 md:pl-12 group">
+                <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[#c89666] group-hover:scale-150 transition-transform duration-300 shadow-[0_0_10px_#c89666]"></div>
+                <div class="absolute left-[-100px] top-0 hidden md:block w-20 text-right">
+                    <span class="serif text-[#c89666] text-sm font-bold tracking-wider">Present</span>
+                </div>
+                <div class="bg-white/[0.02] border border-white/5 hover:border-[#c89666]/30 p-5 rounded-xl backdrop-blur-sm transition-all duration-300">
+                    <span class="serif text-[#c89666] text-xs font-bold md:hidden block mb-1">Modern Era</span>
+                    <h3 class="text-xl font-bold text-white mb-2">Craft & Third Wave</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Today's coffee movement focuses on single-origin sourcing, direct trade sustainability, precise roasting, and artisanal pour-over techniques.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- 4. PRODUCTION, SCIENCE, AND WORLD METRICS SECTION -->
+    <section id="production" class="py-28 px-6 bg-[#080302] border-t border-white/5">
+        <div class="max-w-6xl mx-auto">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                <!-- Left: Production Statistics Table -->
+                <div class="lg:col-span-6 space-y-6 reveal">
+                    <span class="text-[#c89666] uppercase tracking-[0.25em] text-xs font-bold">Global Data</span>
+                    <h3 class="serif text-4xl font-bold text-white">Top Coffee Producers</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Coffee is a massive global agricultural asset. While over 70 countries produce coffee, these five nations dominate the marketplace.
+                    </p>
+                    
+                    <div class="overflow-hidden rounded-2xl border border-white/10 bg-white/5">
+                        <table class="w-full text-left text-sm text-gray-300">
+                            <thead class="bg-[#c89666]/10 text-xs uppercase text-[#c89666]">
+                                <tr>
+                                    <th class="p-4">Rank</th>
+                                    <th class="p-4">Country</th>
+                                    <th class="p-4">Primary Bean Specialty</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-white/5">
+                                <tr class="hover:bg-white/5 transition">
+                                    <td class="p-4 font-bold text-[#c89666]">#1</td>
+                                    <td class="p-4 text-white">Brazil</td>
+                                    <td class="p-4">Arabica (Smooth, sweet, nutty)</td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition">
+                                    <td class="p-4 font-bold text-[#c89666]">#2</td>
+                                    <td class="p-4 text-white">Vietnam</td>
+                                    <td class="p-4">Robusta (Strong, high caffeine)</td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition">
+                                    <td class="p-4 font-bold text-[#c89666]">#3</td>
+                                    <td class="p-4 text-white">Colombia</td>
+                                    <td class="p-4">Arabica (Balanced, mild, caramel)</td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition">
+                                    <td class="p-4 font-bold text-[#c89666]">#4</td>
+                                    <td class="p-4 text-white">Indonesia</td>
+                                    <td class="p-4">Robusta & Specialty (Earthy, bold)</td>
+                                </tr>
+                                <tr class="hover:bg-white/5 transition">
+                                    <td class="p-4 font-bold text-[#c89666]">#5</td>
+                                    <td class="p-4 text-white">Ethiopia</td>
+                                    <td class="p-4">Arabica (Floral, complex, fruity)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Right: Botany and Science -->
+                <div class="lg:col-span-6 space-y-8 reveal">
+                    <div class="p-8 glass rounded-3xl space-y-4">
+                        <h4 class="serif text-2xl font-bold text-white"><i class="fa-solid fa-leaf text-[#c89666] mr-2"></i>Arabica vs. Robusta</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Commercial coffee revolves around two main species:
+                        </p>
+                        <ul class="space-y-3 text-xs text-gray-300">
+                            <li><strong class="text-white">Coffea Arabica:</strong> Accounts for 60-70% of global yield. Prefers high altitudes, yielding elegant, sweet, and low-bitterness complexities.</li>
+                            <li><strong class="text-white">Coffea Canephora (Robusta):</strong> Extremely resilient, high disease resistance, flourishes at low altitudes. Delivers twice the caffeine but with a much sharper, bitter, and woody profile.</li>
+                        </ul>
+                    </div>
+
+                    <div class="p-8 glass rounded-3xl space-y-4">
+                        <h4 class="serif text-2xl font-bold text-white"><i class="fa-solid fa-flask text-[#c89666] mr-2"></i>Science & Wellness</h4>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <span class="text-xs font-bold text-[#c89666] block mb-1">PROS:</span>
+                                <p class="text-[11px] text-gray-400 leading-relaxed">Boosted focus, mental stamina, fast reaction speeds, antioxidants, and cellular defense.</p>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-[#c89666] block mb-1">CONS:</span>
+                                <p class="text-[11px] text-gray-400 leading-relaxed">Excess consumption can lead to sleep disruptions, elevated resting pulse, and mild dependence.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Global Rituals & Modern Challenges -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 reveal">
+                <div class="glass p-6 rounded-3xl">
+                    <div class="text-[#c89666] text-2xl mb-4"><i class="fa-solid fa-earth-americas"></i></div>
+                    <h5 class="serif text-lg font-bold text-white mb-2">Global Rituals</h5>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        From **Ethiopian Coffee Ceremonies** with frankincense, to standing espresso bars in **Italy**, down to **South Indian Filter Coffee** poured dramatically from brass tumblers, coffee is a social language.
+                    </p>
+                </div>
+                <div class="glass p-6 rounded-3xl">
+                    <div class="text-[#c89666] text-2xl mb-4"><i class="fa-solid fa-temperature-arrow-up"></i></div>
+                    <h5 class="serif text-lg font-bold text-white mb-2">Climate Risks</h5>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Rising global temperatures, prolonged dry seasons, and rampant diseases like **coffee leaf rust** threaten traditional growing landscapes, pushing researchers to seek climate-resilient hybrid species.
+                    </p>
+                </div>
+                <div class="glass p-6 rounded-3xl">
+                    <div class="text-[#c89666] text-2xl mb-4"><i class="fa-solid fa-handshake"></i></div>
+                    <h5 class="serif text-lg font-bold text-white mb-2">Ethical Trade</h5>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Historically plagued by extreme price volatility, the specialty coffee industry now prioritizes **Direct Trade** and farm-to-cup transparency to ensure fair living wages for rural harvesters.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. VIRAL & ULTRA-EXOTIC CURATIONS -->
+    <section id="exotics" class="min-h-screen py-28 px-6 md:px-12 bg-[#120704]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20 reveal">
+                <span class="text-[#c89666] uppercase tracking-[0.25em] text-xs font-bold">Rare Luxuries & Pop Culture Hits</span>
+                <h2 class="serif text-4xl md:text-6xl font-black mt-2 text-white">Ultra-Exotic & Viral Curations</h2>
+                <p class="text-gray-400 mt-4 max-w-xl mx-auto">Exploring rare geological anomalies, animal-processed wonders, and the global social trends that took over the internet.</p>
+                <div class="w-20 h-1 bg-[#c89666] mx-auto mt-6 rounded"></div>
+            </div>
+
+            <!-- Big Interactive Grid of Exotics & Virals -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Exotic 1: Black Ivory Coffee -->
+                <div class="glass flex flex-col md:flex-row rounded-3xl overflow-hidden reveal hover:border-[#c89666]/40 transition duration-500">
+                    <div class="md:w-2/5 h-64 md:h-auto bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=600');"></div>
+                    <div class="p-8 md:w-3/5 flex flex-col justify-center">
+                        <span class="text-xs font-bold uppercase text-[#c89666] tracking-widest mb-1">Northern Thailand</span>
+                        <h3 class="serif text-2xl font-bold mb-2 text-white">Black Ivory Coffee</h3>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-4">Passing through the digestive tract of elephants, enzymes naturally break down the bitter proteins. This generates an ultra-smooth cup featuring unique, complex notes of dark chocolate, spices, and red berries.</p>
+                        <div class="flex items-center justify-between mt-auto pt-2">
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-[#c89666] bg-[#c89666]/10 px-3 py-1 rounded-full">Rarity: $3,000/Kg</span>
+                            <span class="text-[11px] text-gray-500 font-bold">Extremely Limited</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exotic 2: Panama Geisha -->
+                <div class="glass flex flex-col md:flex-row rounded-3xl overflow-hidden reveal hover:border-[#c89666]/40 transition duration-500">
+                    <div class="md:w-2/5 h-64 md:h-auto bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=600');"></div>
+                    <div class="p-8 md:w-3/5 flex flex-col justify-center">
+                        <span class="text-xs font-bold uppercase text-[#c89666] tracking-widest mb-1">Boquete, Panama</span>
+                        <h3 class="serif text-2xl font-bold mb-2 text-white">Panama Geisha</h3>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-4">The "Burgundy" of coffee, famous for breaking global auction records. Sourced high on volcanic hillsides, this premium cup releases exceptional aromatic floral notes of jasmine, bergamot, and tropical fruit.</p>
+                        <div class="flex items-center justify-between mt-auto pt-2">
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-[#c89666] bg-[#c89666]/10 px-3 py-1 rounded-full">Rarity: Highly Coveted</span>
+                            <span class="text-[11px] text-gray-500 font-bold">Championship Grade</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exotic 3: Misha Coati Coffee -->
+                <div class="glass flex flex-col md:flex-row rounded-3xl overflow-hidden reveal hover:border-[#c89666]/40 transition duration-500">
+                    <div class="md:w-2/5 h-64 md:h-auto bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=600');"></div>
+                    <div class="p-8 md:w-3/5 flex flex-col justify-center">
+                        <span class="text-xs font-bold uppercase text-[#c89666] tracking-widest mb-1">Andean Forests, Peru</span>
+                        <h3 class="serif text-2xl font-bold mb-2 text-white">Misha Coati Coffee</h3>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-4">Exquisitely processed by wild Mishashos (coatis). Their diet of pineapples, papayas, and citrus results in a deeply sweet, non-bitter cup. The beans are gathered, purified, and roasted up to 220°C.</p>
+                        <div class="flex items-center justify-between mt-auto pt-2">
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-[#c89666] bg-[#c89666]/10 px-3 py-1 rounded-full">Rarity: €1,400/Kg</span>
+                            <span class="text-[11px] text-gray-500 font-bold">Tropical Infused</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exotic 4: Saint Helena Coffee -->
+                <div class="glass flex flex-col md:flex-row rounded-3xl overflow-hidden reveal hover:border-[#c89666]/40 transition duration-500">
+                    <div class="md:w-2/5 h-64 md:h-auto bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=600');"></div>
+                    <div class="p-8 md:w-3/5 flex flex-col justify-center">
+                        <span class="text-xs font-bold uppercase text-[#c89666] tracking-widest mb-1">South Atlantic Island</span>
+                        <h3 class="serif text-2xl font-bold mb-2 text-white">Saint Helena</h3>
+                        <p class="text-gray-400 text-xs leading-relaxed mb-4">Grown on the isolated island of Napoleon's exile. Unparalleled geographic isolation paired with volcanic micro-climates creates a beautifully clear flavor profile carrying hints of citrus acidity and sweet caramel.</p>
+                        <div class="flex items-center justify-between mt-auto pt-2">
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-[#c89666] bg-[#c89666]/10 px-3 py-1 rounded-full">Rarity: Legendary</span>
+                            <span class="text-[11px] text-gray-500 font-bold">Napoleon's Choice</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREMIUM FOOTER -->
+    <footer class="bg-[#040101] border-t border-[#c89666]/10 py-16 px-6 text-center text-gray-500 text-sm">
+        <div class="max-w-4xl mx-auto space-y-6">
+            <h2 class="serif text-[#c89666] text-2xl font-bold tracking-[0.2em]">CAFÉ ESSENCE</h2>
+            <p class="text-gray-400 max-w-md mx-auto text-sm leading-relaxed">Elevating the aesthetics of coffee craftsmanship through precise digital designs and premium user interactions.</p>
+            <div class="flex justify-center space-x-6 text-lg text-gray-400 pt-2">
+                <a href="#" class="hover:text-[#c89666] transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-[#c89666] transition-colors"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="#" class="hover:text-[#c89666] transition-colors"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <hr class="border-[#c89666]/10 w-24 mx-auto my-6">
+           <footer class="w-full py-4">
+    <div class="flex justify-center items-center">
+        <p class="text-xs text-gray-500 text-center">
+            Designed by
+            <span class="text-[#c89666] font-semibold">
+                Ruchita V Bhosale
+            </span>
+        </p>
+    </div>
+</footer>
+        </div>
+    </footer>
+
+</body>
+</html>
